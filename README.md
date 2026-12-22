@@ -1,6 +1,6 @@
 # Explainable machine learning for drug-induced liver injury concern
 
-**Manasa Maddipatla** · Independent biomedical AI portfolio project · December 2026
+**Manasa Maddipatla** · Independent biomedical AI portfolio project
 
 ## Motivation and research question
 
