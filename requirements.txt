@@ -1,0 +1,11 @@
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+rdkit==2026.09.3
+shap==0.54.1
+matplotlib==3.10.0
+seaborn==0.13.2
+requests==2.34.2
+openpyxl
+tqdm
+scipy

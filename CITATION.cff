@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this exploratory project, please cite it and the underlying data and methods separately."
+title: "Explainable Machine Learning for Drug-Induced Liver Injury Concern"
+type: software
+authors:
+  - family-names: Maddipatla
+    given-names: Manasa
+version: "1.0"
+date-released: "2026-12-22"

@@ -1,0 +1,7 @@
+Stage,Records
+Original FDA dataset,1336
+Binary label selection,631
+Successful structure retrieval,556
+Initial chemical screening,500
+Single-component baseline,294
+Final modelling dataset,277
